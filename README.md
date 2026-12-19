@@ -1,10 +1,11 @@
 # epubScan utility in Python
 
-This repo contains the `epubscan` utility in Python code.
+**epubscan** is a Python CLI tool to inspect metadata, internal structure, and content details from **EPUB** and **EPUB 3** ebook files.
 
-This utility allows to get information from a EPUB file, getting information about:
-
-* epub metadata
+### Extracted Information
+- EPUB publication metadata (e.g., title, author, identifiers, language)
+- Internal package and archive structure
+- Content and chapter/manifest details
 
 ## Requirements
 
