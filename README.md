@@ -9,11 +9,8 @@
 
 ## Requirements
 
-* You must have the following installed:
-  * Python 3
-
-* The code was written for:
-  * Python 3
+- Python 3.x
+- Dependencies listed in `requirements.txt`
 
 ## Use a Virtual Environment
 
