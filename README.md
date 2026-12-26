@@ -9,8 +9,8 @@
 
 ## Requirements
 
-- Python 3.x
-- Dependencies listed in `requirements.txt`
+- **Python**: 3.x
+- **Packages** (in `requirements.txt`): `EbookLib`, `lxml`, `six`.
 
 ## Use a Virtual Environment
 
